@@ -15,8 +15,12 @@
   },
   "dependencies": {
     "@fontsource/jetbrains-mono": "5.2.6",
-    "sharp": "0.35.4",
+    "jpeg-js": "0.4.4",
+    "pngjs": "7.0.0",
     "simple-icons": "15.6.0",
     "subset-font": "2.4.0"
+  },
+  "optionalDependencies": {
+    "sharp": "0.35.4"
   }
 }

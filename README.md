@@ -5,7 +5,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg">
-  <img alt="YOURNAME. Full stack developer who builds cinematic portfolio sites. Your City, Country. Profile photo and name drawn with contribution squares." src="profile/cards/header-dark.svg" width="100%">
+  <img alt="Abqory. Full Stack Developer. Jawa Barat, Bogor, Indonesia. Profile photo and name drawn with contribution squares." src="profile/cards/header-dark.svg" width="100%">
 </picture>
 </p>
 
@@ -13,7 +13,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg">
-  <img alt="About YOURNAME, as a git log, newest first: feat: building my cinematic portfolio site (today); learn: WebGL shaders and scroll animation (this week); ship: portfolio v2 is live (last month); init: wrote my first line of code (2024)." src="profile/cards/about-dark.svg" width="100%">
+  <img alt="About Abqory, as a git log, newest first: feat: building my cinematic portfolio site (today); learn: Business Intelligence (BI) (this week); ship: portfolio v2 is live (last month); init: wrote my first line of code (2024)." src="profile/cards/about-dark.svg" width="100%">
 </picture>
 </p>
 
@@ -21,7 +21,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg">
-  <img alt="Tech stack: JavaScript, TypeScript, React, Next.js, Node.js, Tailwind CSS, HTML5, CSS3, Git, GitHub, Figma, Vite, Three.js, GSAP, PostgreSQL, Docker." src="profile/cards/stack-dark.svg" width="100%">
+  <img alt="Tech stack: Astro, JavaScript, TypeScript, React, Next.js, Node.js, Tailwind CSS, HTML5, CSS3, Git, GitHub, Figma, Vite, Three.js, GSAP, PostgreSQL." src="profile/cards/stack-dark.svg" width="100%">
 </picture>
 </p>
 
@@ -55,66 +55,66 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/your-username/cinematic-portfolio">
+<a href="https://github.com/abqoryme/AizawaBotX">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg">
-  <img alt="Project cinematic-portfolio: Scroll-driven portfolio site with shader transitions and a film-style intro. Language: TypeScript. Tags: nextjs, webgl, gsap." src="profile/cards/project-1-dark.svg" width="49%">
+  <img alt="Project Whatsapp-Bot: Multi-purpose modern WhatsApp Bot. Built with Baileys, modular commands, hot-reload, with habit tracker, quiz, shop features, and more. Language: JavaScript. Tags: nodejs, panel, shell." src="profile/cards/project-1-dark.svg" width="49%">
 </picture>
 </a>
-<a href="https://github.com/your-username/square-profile">
+<a href="https://github.com/abqoryme/Website-HIMASIF">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg">
-  <img alt="Project square-profile: This profile README: every card is an SVG built from contribution squares. Language: JavaScript. Tags: svg, github-actions, node." src="profile/cards/project-2-dark.svg" width="49%">
+  <img alt="Project Website-HIMASIF: Website resmi HIMASIF. Dibangun dengan Laravel Blade, dan Vite. Language: Laravel. Tags: laravel, blade, vite." src="profile/cards/project-2-dark.svg" width="49%">
 </picture>
 </a>
 </p>
 
 <p align="center">
-<a href="https://github.com/your-username/motion-kit">
+<a href="https://github.com/abqoryme/LightKira">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg">
-  <img alt="Project motion-kit: Small library of copy-paste scroll and hover animations for landing pages. Language: CSS. Tags: css, animation, ui." src="profile/cards/project-3-dark.svg" width="49%">
+  <img alt="Project Personal-Blogs: Forked in Firefly. Language: Astro. Tags: css, animation, ui." src="profile/cards/project-3-dark.svg" width="49%">
 </picture>
 </a>
-<a href="https://github.com/your-username/tiny-api">
+<a href="https://github.com/abqoryme/Migi-restapi">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg">
-  <img alt="Project tiny-api: A minimal REST API starter with auth, validation and a Postgres schema. Language: Go. Tags: api, postgres, docker." src="profile/cards/project-4-dark.svg" width="49%">
+  <img alt="Project Migi-restapi: A minimal REST API starter with auth, validation and a Postgres schema. Language: JavaScript. Tags: api." src="profile/cards/project-4-dark.svg" width="49%">
 </picture>
 </a>
 </p>
 
 <p align="center">
-<a href="https://instagram.com/your-handle">
+<a href="https://instagram.com/abqoryme">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg">
-  <img alt="Instagram: @your-handle" src="profile/cards/link-1-dark.svg" width="23%">
+  <img alt="Instagram: @abqoryme" src="profile/cards/link-1-dark.svg" width="23%">
 </picture>
 </a>
-<a href="https://github.com/your-username">
+<a href="https://github.com/abqoryme">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg">
-  <img alt="GitHub: @your-username" src="profile/cards/link-2-dark.svg" width="23%">
+  <img alt="GitHub: @abqoryme" src="profile/cards/link-2-dark.svg" width="23%">
 </picture>
 </a>
-<a href="https://www.linkedin.com/in/your-handle">
+<a href="https://www.linkedin.com/in/ahmad-abqory-westjava">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg">
-  <img alt="LinkedIn: in/your-handle" src="profile/cards/link-3-dark.svg" width="23%">
+  <img alt="LinkedIn: in/ahmad-abqory-westjava" src="profile/cards/link-3-dark.svg" width="23%">
 </picture>
 </a>
-<a href="mailto:you@example.com">
+<a href="mailto:a.abqory@proton.me">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg">
-  <img alt="Email: you@example.com" src="profile/cards/link-4-dark.svg" width="23%">
+  <img alt="Email: a.abqory@proton.me" src="profile/cards/link-4-dark.svg" width="23%">
 </picture>
 </a>
 </p>
