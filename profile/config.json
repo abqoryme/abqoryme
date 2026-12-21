@@ -1,0 +1,90 @@
+{
+  "username": "abqoryme",
+  "name": "Ahmad Abqory",
+  "role": "Full Stack Developer",
+  "location": "Jawa Barat, Bogor, Indonesia",
+  "avatar": {
+    "file": "avatar.jpg",
+    "zoom": 1.25,
+    "focusX": 0.5,
+    "focusY": 0.46,
+    "bgTolerance": 24
+  },
+  "about": [
+    { "message": "feat: building my cinematic portfolio site", "date": "today" },
+    { "message": "learn: Business Intelligence (BI)", "date": "this week" },
+    { "message": "ship: portfolio v2 is live", "date": "last month" },
+    { "message": "init: wrote my first line of code", "date": "2024" }
+  ],
+  "stack": [
+    "Astro",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Tailwind CSS",
+    "HTML5",
+    "CSS3",
+    "Git",
+    "GitHub",
+    "Figma",
+    "Vite",
+    "Three.js",
+    "GSAP",
+    "PostgreSQL",
+    "Docker"
+  ],
+  "projects": [
+    {
+      "name": "Whatsapp-Bot",
+      "url": "https://github.com/abqoryme/AizawaBotX",
+      "description": "Multi-purpose modern WhatsApp Bot. Built with Baileys, modular commands, hot-reload, with habit tracker, quiz, shop features, and more.",
+      "language": "JavaScript",
+      "tags": ["nodejs", "panel", "shell"]
+    },
+    {
+      "name": "Website-HIMASIF",
+      "url": "https://github.com/abqoryme/Website-HIMASIF",
+      "description": "Website resmi HIMASIF. Dibangun dengan Laravel Blade, dan Vite.",
+      "language": "Laravel",
+      "tags": ["laravel", "blade", "vite"]
+    },
+    {
+      "name": "Personal-Blogs",
+      "url": "https://github.com/abqoryme/LightKira",
+      "description": "Forked in Firefly.",
+      "language": "Astro",
+      "tags": ["css", "animation", "ui"]
+    },
+    {
+      "name": "Migi-restapi",
+      "url": "https://github.com/abqoryme/Migi-restapi",
+      "description": "A minimal REST API starter with auth, validation and a Postgres schema.",
+      "language": "JavaScript",
+      "tags": ["api"]
+    }
+  ],
+  "links": [
+    { "type": "instagram", "label": "Instagram", "handle": "@abqoryme", "url": "https://instagram.com/abqoryme" },
+    { "type": "github", "label": "GitHub", "handle": "@abqoryme", "url": "https://github.com/abqoryme" },
+    { "type": "linkedin", "label": "LinkedIn", "handle": "in/ahmad-abqory-westjava", "url": "https://www.linkedin.com/in/ahmad-abqory-westjava" },
+    { "type": "email", "label": "Email", "handle": "a.abqory@proton.me", "url": "mailto:a.abqory@proton.me" }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "text2": "#7A5E5A",
+      "ramp": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "text2": "#A98F8B",
+      "ramp": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
