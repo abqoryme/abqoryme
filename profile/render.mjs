@@ -69,7 +69,7 @@ const alts = {};
 let count = 0;
 const sizes = [];
 for (const name of ['light', 'dark']) {
-  const theme = buildTheme(name, cfg.theme);
+  const theme = buildTheme(name, cfg);
   const ctx = { cfg, theme, data, grid };
   const cards = [
     header(ctx),

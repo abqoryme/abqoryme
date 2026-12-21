@@ -10,6 +10,7 @@
     "focusY": 0.46,
     "bgTolerance": 24
   },
+  "palette": "blue",
   "about": [
     { "message": "feat: building my cinematic portfolio site", "date": "today" },
     { "message": "learn: Business Intelligence (BI)", "date": "this week" },
@@ -70,21 +71,5 @@
     { "type": "github", "label": "GitHub", "handle": "@abqoryme", "url": "https://github.com/abqoryme" },
     { "type": "linkedin", "label": "LinkedIn", "handle": "in/ahmad-abqory-westjava", "url": "https://www.linkedin.com/in/ahmad-abqory-westjava" },
     { "type": "email", "label": "Email", "handle": "a.abqory@proton.me", "url": "mailto:a.abqory@proton.me" }
-  ],
-  "theme": {
-    "light": {
-      "card": "#FBF3EC",
-      "border": "#EAD3CC",
-      "text": "#1E0B0C",
-      "text2": "#7A5E5A",
-      "ramp": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
-    },
-    "dark": {
-      "card": "#140A0B",
-      "border": "#2E1A1C",
-      "text": "#FBF3EC",
-      "text2": "#A98F8B",
-      "ramp": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
-    }
-  }
+  ]
 }
