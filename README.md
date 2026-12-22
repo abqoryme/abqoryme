@@ -29,12 +29,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img alt="GitHub stats: 6413 commits, 15 PRs, 8 issues, 21 stars, 19 repos." src="profile/cards/stats-dark.svg" width="49%">
+  <img alt="GitHub stats: 6416 commits, 15 PRs, 8 issues, 21 stars, 19 repos." src="profile/cards/stats-dark.svg" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-  <img alt="Most used languages: Astro 26.6%, JavaScript 21.3%, TypeScript 18.6%, CSS 12.6%, HTML 7.9%, Other 12.9%." src="profile/cards/languages-dark.svg" width="49%">
+  <img alt="Most used languages: Astro 26.5%, JavaScript 21.4%, TypeScript 18.6%, CSS 12.6%, HTML 7.9%, Other 12.9%." src="profile/cards/languages-dark.svg" width="49%">
 </picture>
 </p>
 
@@ -42,7 +42,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img alt="Contribution graph for the last year. 3799 contributions in total, current streak 366 days, longest streak 366 days." src="profile/cards/streak-dark.svg" width="100%">
+  <img alt="Contribution graph for the last year. 3802 contributions in total, current streak 367 days, longest streak 367 days." src="profile/cards/streak-dark.svg" width="100%">
 </picture>
 </p>
 
