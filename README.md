@@ -29,7 +29,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img alt="GitHub stats: 6416 commits, 15 PRs, 8 issues, 21 stars, 19 repos." src="profile/cards/stats-dark.svg" width="49%">
+  <img alt="GitHub stats: 6419 commits, 15 PRs, 8 issues, 21 stars, 19 repos." src="profile/cards/stats-dark.svg" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
@@ -42,7 +42,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img alt="Contribution graph for the last year. 3802 contributions in total, current streak 367 days, longest streak 367 days." src="profile/cards/streak-dark.svg" width="100%">
+  <img alt="Contribution graph for the last year. 3805 contributions in total, current streak 368 days, longest streak 368 days." src="profile/cards/streak-dark.svg" width="100%">
 </picture>
 </p>
 
